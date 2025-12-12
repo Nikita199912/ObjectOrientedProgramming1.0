@@ -1,0 +1,22 @@
+/target/
+
+# IntelliJ IDEA
+/.idea/
+/out/
+/*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs and temp
+*.log
+*.tmp
+
+# Java
+*.class
+
+- .idea/
+- *.iml
+- target/
+- out/
